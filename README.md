@@ -1,8 +1,6 @@
 # Duracell Energy Cloud
 
-<img src="custom_components/duracell_energy_cloud/brand/icon.png" width="96" alt="Community energy integration icon">
-
-Unofficial, read-only Home Assistant integration for Duracell Energy cloud monitoring.
+Unofficial, read-only [Home Assistant](https://www.home-assistant.io/) integration for Duracell Energy cloud monitoring.
 
 Monitor your battery, solar generation and home power from Home Assistant. One shared cloud request refreshes all sensors every two minutes by default.
 
